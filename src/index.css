@@ -1,0 +1,123 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-accent: #1E3A5F;
+  --color-on-accent: #FFFFFF;
+  --color-success: #166534;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+  --color-warning: #A16207;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF9C3;
+  --color-on-warning-container: #713F12;
+
+  --color-light-primary: #005048;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #006A60;
+  --color-light-on-primary-container: #95E7DA;
+  --color-light-secondary: #455F87;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #B6D0FE;
+  --color-light-on-secondary-container: #3F5980;
+  --color-light-tertiary: #00497E;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #1561A0;
+  --color-light-on-tertiary-container: #C0DBFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD5;
+  --color-light-on-error-container: #930009;
+  --color-light-background: #F7FAF8;
+  --color-light-on-background: #181C1B;
+  --color-light-surface: #F7FAF8;
+  --color-light-surface-dim: #D7DBD9;
+  --color-light-surface-bright: #F7FAF8;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F4F2;
+  --color-light-surface-container: #EBEFEC;
+  --color-light-surface-container-high: #E5E9E7;
+  --color-light-surface-container-highest: #E0E3E1;
+  --color-light-on-surface: #181C1B;
+  --color-light-surface-variant: #DAE5E2;
+  --color-light-on-surface-variant: #3E4947;
+  --color-light-outline: #6E7977;
+  --color-light-outline-variant: #BEC9C6;
+  --color-light-inverse-surface: #2D3130;
+  --color-light-inverse-on-surface: #EEF1EF;
+  --color-light-inverse-primary: #84D5C8;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-label: "Commissioner", sans-serif;
+  --font-mono: "Reddit Mono", monospace;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 18px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+.shadow-elev-2 {
+  box-shadow: 0 4px 14px -2px rgba(24, 28, 27, 0.08), 0 2px 6px -1px rgba(24, 28, 27, 0.04);
+}
+
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #8CA09C #E5E9E7;
+  scrollbar-gutter: stable;
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  width: 9px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: #E5E9E7;
+  border-left: 1px solid #D1DBD8;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background-color: #8CA09C;
+  border-radius: 6px;
+  border: 2px solid #E5E9E7;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #005048;
+}
+

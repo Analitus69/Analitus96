@@ -1,0 +1,813 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Analyze — LogGrid</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="018e2cb62fd1d915===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#1E3A5F',
+        'on-accent': '#FFFFFF',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#A16207',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF9C3',
+        'on-warning-container': '#713F12',
+        'light-primary': '#005048',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#006A60',
+        'light-on-primary-container': '#95E7DA',
+        'light-secondary': '#455F87',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B6D0FE',
+        'light-on-secondary-container': '#3F5980',
+        'light-tertiary': '#00497E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1561A0',
+        'light-on-tertiary-container': '#C0DBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#930009',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#181C1B',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D7DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#181C1B',
+        'light-surface-variant': '#DAE5E2',
+        'light-on-surface-variant': '#3E4947',
+        'light-outline': '#6E7977',
+        'light-outline-variant': '#BEC9C6',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EEF1EF',
+        'light-inverse-primary': '#84D5C8',
+        'dark-primary': '#84D5C8',
+        'dark-on-primary': '#003732',
+        'dark-primary-container': '#006A60',
+        'dark-on-primary-container': '#95E7DA',
+        'dark-secondary': '#ADC8F5',
+        'dark-on-secondary': '#133156',
+        'dark-secondary-container': '#2D476E',
+        'dark-on-secondary-container': '#9CB6E3',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#1561A0',
+        'dark-on-tertiary-container': '#C0DBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-error-container': '#930009',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-background': '#101413',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101413',
+        'dark-surface-dim': '#101413',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#181C1B',
+        'dark-surface-container': '#1C201F',
+        'dark-surface-container-high': '#272B2A',
+        'dark-surface-container-highest': '#313634',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3E4947',
+        'dark-on-surface-variant': '#BEC9C6',
+        'dark-outline': '#889390',
+        'dark-outline-variant': '#3E4947',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#016A60',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Reddit+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Compact Top Bar: Brand + Small Mode Switcher (Edited / Analyze) + File Actions -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-5 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-4">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-2">
+          <div class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md">table_rows</span>
+          </div>
+          <span class="font-headline text-title-md text-light-on-surface leading-tight">DT ANALYZER</span>
+        </div>
+
+        <span class="hidden sm:inline-block w-px h-5 bg-light-outline-variant" aria-hidden="true"></span>
+
+        <!-- Compact Mode Switcher at Top -->
+        <nav aria-label="Mode utama" class="inline-flex items-center p-0.5 rounded bg-light-surface-container border border-light-outline-variant gap-0.5">
+          <a href="../edited-workspace/EditedWorkspace.html" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md">edit_note</span>
+            <span>Edited</span>
+          </a>
+          <a href="#analyze" aria-current="page" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-md border border-light-outline-variant/60 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;">analytics</span>
+            <span>Analyze</span>
+          </a>
+        </nav>
+
+        <span class="hidden lg:inline-block w-px h-5 bg-light-outline-variant" aria-hidden="true"></span>
+
+        <!-- Active File Context -->
+        
+      </div>
+
+      
+    </header>
+
+    <!-- Secondary Strip: Alat & Play Menus -->
+    <div aria-label="Menu Alat dan Play" class="bg-light-surface-container-low border-b border-light-outline-variant px-5 py-1.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-3">
+        <!-- Menu Alat + Dropdown Color Set -->
+        <div class="relative">
+          <button type="button" id="btn-menu-alat" aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">build</span>
+            <span>Alat</span>
+            <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div id="menu-alat-dropdown" role="menu" aria-label="Menu Alat" class="hidden absolute left-0 top-full mt-1 w-60 rounded border border-light-outline-variant bg-light-surface-container-lowest shadow-elev-2 p-1.5 z-20">
+            <div class="px-2 py-1 flex items-center gap-1.5 border-b border-light-outline-variant/70 mb-1">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">palette</span>
+              <span class="font-label text-label-md text-light-on-surface">Color Set</span>
+            </div>
+            <button type="button" role="menuitemradio" aria-checked="true" data-color-set="Signal RSRP" class="color-set-option w-full text-left px-2 py-1.5 rounded bg-light-surface-container text-light-primary flex items-center justify-between gap-2 transition-colors duration-state-change">
+              <span class="font-body text-body-sm">Signal RSRP</span>
+              <span class="flex items-center gap-1" aria-hidden="true">
+                <span class="w-2.5 h-2.5 rounded-full bg-success"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-warning"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-error"></span>
+              </span>
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="false" data-color-set="SINR Threshold" class="color-set-option w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container text-light-on-surface flex items-center justify-between gap-2 transition-colors duration-state-change">
+              <span class="font-body text-body-sm">SINR Threshold</span>
+              <span class="flex items-center gap-1" aria-hidden="true">
+                <span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-warning"></span>
+              </span>
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="false" data-color-set="Status Log" class="color-set-option w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container text-light-on-surface flex items-center justify-between gap-2 transition-colors duration-state-change">
+              <span class="font-body text-body-sm">Status Log</span>
+              <span class="flex items-center gap-1" aria-hidden="true">
+                <span class="w-2.5 h-2.5 rounded-full bg-success-container border border-light-outline-variant"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-warning-container border border-light-outline-variant"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-light-error-container border border-light-outline-variant"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <span class="w-px h-5 bg-light-outline-variant" aria-hidden="true"></span>
+
+        <!-- Menu Play: Transport Kontrol (Percepat Kiri, Kiri, Play/Pause, Stop, Kanan, Percepat Kanan) -->
+        <div role="group" aria-label="Kontrol Play Trek" class="inline-flex items-center gap-0.5 p-0.5 rounded bg-light-surface-container-lowest border border-light-outline-variant">
+          <button type="button" id="btn-play-fast-rewind" title="Percepat trek ke kiri" aria-label="Percepat trek ke kiri" class="px-2 py-1 rounded-sm hover:bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center justify-center transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">fast_rewind</span>
+          </button>
+          <button type="button" id="btn-play-prev" title="Ke trek kiri" aria-label="Ke trek kiri" class="px-2 py-1 rounded-sm hover:bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center justify-center transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">skip_previous</span>
+          </button>
+          <button type="button" id="btn-menu-play" aria-pressed="false" title="Play / Pause" aria-label="Play atau Pause" class="px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary hover:opacity-90 inline-flex items-center gap-1 font-label text-label-md transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span id="play-menu-icon" class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            <span id="play-menu-label">Play</span>
+          </button>
+          <button type="button" id="btn-play-stop" title="Stop" aria-label="Stop" class="px-2 py-1 rounded-sm hover:bg-light-surface-container text-light-on-surface-variant hover:text-light-error inline-flex items-center justify-center transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">stop</span>
+          </button>
+          <button type="button" id="btn-play-next" title="Ke trek kanan" aria-label="Ke trek kanan" class="px-2 py-1 rounded-sm hover:bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center justify-center transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">skip_next</span>
+          </button>
+          <button type="button" id="btn-play-fast-forward" title="Percepat trek ke kanan" aria-label="Percepat trek ke kanan" class="px-2 py-1 rounded-sm hover:bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center justify-center transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">fast_forward</span>
+          </button>
+        </div>
+      </div>
+
+      <span id="alat-play-status" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Siap · Trek 1/8 · 1x · Color Set: Signal RSRP</span>
+    </div>
+
+    <!-- Workspace Body: Left Feature Panel + Right Data Grid -->
+    <div class="flex-1 flex flex-col md:flex-row min-w-0">
+
+      <!-- Left Panel: Compact Logfile/BTS/MAP Menu + 3 Collapsible Sub-Menus (Folder, Logfile, Param) -->
+      <aside id="rail-content" class="hidden md:flex w-full md:w-64 shrink-0 bg-light-surface-container-low border-b md:border-b-0 md:border-r border-light-outline-variant flex-col justify-between">
+        <div class="flex flex-col">
+
+          <!-- Small Top Menu inside Left Panel: Logfile | BTS | MAP -->
+          <div class="p-3 border-b border-light-outline-variant bg-light-surface-container/60">
+            <div role="tablist" aria-label="Kategori sumber kiri" class="grid grid-cols-3 gap-1 p-0.5 rounded bg-light-surface-container border border-light-outline-variant">
+              <button type="button" role="tab" aria-selected="true" data-left-tab="logfile" class="left-tab-btn px-2 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-md border border-light-outline-variant/60 transition-colors duration-state-change">Logfile</button>
+              <button type="button" role="tab" aria-selected="false" data-left-tab="bts" class="left-tab-btn px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">BTS</button>
+              <button type="button" role="tab" aria-selected="false" data-left-tab="map" class="left-tab-btn px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">MAP</button>
+            </div>
+          </div>
+
+          <!-- Panel 1: Logfile (3 Collapsible & Scrollable Sub-Menus: Folder, Logfile, Param) -->
+          <div data-left-panel="logfile" class="left-panel-view p-3 flex flex-col gap-2">
+
+            <!-- Sub-menu 1: Folder -->
+            <div class="border border-light-outline-variant rounded bg-light-surface-container-lowest overflow-hidden">
+              <div class="w-full px-2.5 py-1.5 flex items-center justify-between bg-light-surface-container/50">
+                <button type="button" data-collapse-target="section-folder" aria-expanded="true" class="collapse-toggle flex-1 flex items-center gap-1.5 text-left py-0.5 hover:text-light-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">folder</span>
+                  <span class="font-label text-label-md text-light-on-surface">Folder</span>
+                </button>
+                <div class="flex items-center gap-0.5">
+                  <button type="button" id="btn-add-folder" aria-label="Tambah folder baru" title="Tambah folder baru" class="w-6 h-6 rounded inline-flex items-center justify-center text-light-primary hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                  </button>
+                  <button type="button" data-collapse-target="section-folder" aria-expanded="true" aria-label="Tampilkan atau sembunyikan daftar folder" class="collapse-toggle w-6 h-6 rounded inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="collapse-chevron material-symbols-outlined text-body-md transition-transform duration-state-change">expand_more</span>
+                  </button>
+                </div>
+              </div>
+              <div id="section-folder" class="p-2 flex flex-col gap-1 border-t border-light-outline-variant max-h-36 overflow-y-auto">
+                <button type="button" class="w-full text-left px-2 py-1.5 rounded bg-light-surface-variant/50 text-light-on-surface flex items-center justify-between gap-2">
+                  <span class="flex items-center gap-1.5 min-w-0">
+                    <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">folder_open</span>
+                    <span class="font-mono text-mono-sm break-all">drive-test-q4/</span>
+                  </span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">3</span>
+                </button>
+                <button type="button" class="w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container text-light-on-surface-variant flex items-center justify-between gap-2 transition-colors duration-state-change">
+                  <span class="flex items-center gap-1.5 min-w-0">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">folder</span>
+                    <span class="font-mono text-mono-sm break-all">cluster-barat/</span>
+                  </span>
+                  <span class="font-mono text-mono-sm tabular-nums">5</span>
+                </button>
+                <button type="button" class="w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container text-light-on-surface-variant flex items-center justify-between gap-2 transition-colors duration-state-change">
+                  <span class="flex items-center gap-1.5 min-w-0">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">folder</span>
+                    <span class="font-mono text-mono-sm break-all">kalibrasi-rf/</span>
+                  </span>
+                  <span class="font-mono text-mono-sm tabular-nums">2</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Sub-menu 2: Logfile -->
+            <div class="border border-light-outline-variant rounded bg-light-surface-container-lowest overflow-hidden">
+              <button type="button" data-collapse-target="section-logfile" aria-expanded="true" class="collapse-toggle w-full px-2.5 py-2 flex items-center justify-between bg-light-surface-container/50 hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">description</span>
+                  <span class="font-label text-label-md text-light-on-surface">Logfile</span>
+                </span>
+                <span class="collapse-chevron material-symbols-outlined text-body-md text-light-on-surface-variant transition-transform duration-state-change">expand_more</span>
+              </button>
+              <div id="section-logfile" class="p-2 flex flex-col gap-2 border-t border-light-outline-variant">
+                <!-- Search Logfile Input -->
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined text-body-md text-light-on-surface-variant absolute left-2 pointer-events-none">search</span>
+                  <input id="search-logfile-input" type="search" aria-label="Cari logfile" placeholder="Cari logfile..." class="w-full pl-7 pr-2.5 py-1 rounded bg-light-surface-container-low border border-light-outline-variant text-body-sm font-body text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+
+                <!-- Scrollable Logfile List -->
+                <div id="logfile-list" class="flex flex-col gap-1 max-h-44 overflow-y-auto">
+                  <button type="button" data-file-switch="csv" class="file-switch-btn w-full text-left px-2 py-1.5 rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-2 transition-colors duration-state-change">
+                    <div class="min-w-0">
+                      <div class="font-mono text-mono-sm text-light-on-surface break-all">telemetri-sensor-q4.csv</div>
+                      <div class="font-body text-body-sm text-light-on-surface-variant tabular-nums">1.248 baris · CSV</div>
+                    </div>
+                    <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Perubahan belum disimpan" class="inline-block w-2 h-2 rounded-full bg-light-primary shrink-0"></span>
+                  </button>
+
+                  <button type="button" data-file-switch="log" class="file-switch-btn w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container border border-transparent flex items-center justify-between gap-2 transition-colors duration-state-change">
+                    <div class="min-w-0">
+                      <div class="font-mono text-mono-sm text-light-on-surface break-all">sensor-gateway-2026-12.log</div>
+                      <div class="font-body text-body-sm text-light-on-surface-variant tabular-nums">3.890 baris · LOG</div>
+                    </div>
+                  </button>
+
+                  <button type="button" data-file-switch="log" class="file-switch-btn w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container border border-transparent flex items-center justify-between gap-2 transition-colors duration-state-change">
+                    <div class="min-w-0">
+                      <div class="font-mono text-mono-sm text-light-on-surface break-all">nr-sub6-jaksel-01.log</div>
+                      <div class="font-body text-body-sm text-light-on-surface-variant tabular-nums">2.140 baris · LOG</div>
+                    </div>
+                  </button>
+
+                  <button type="button" data-file-switch="csv-cal" class="file-switch-btn w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container border border-transparent flex items-center justify-between gap-2 transition-colors duration-state-change">
+                    <div class="min-w-0">
+                      <div class="font-mono text-mono-sm text-light-on-surface break-all">kalibrasi-node-barat.csv</div>
+                      <div class="font-body text-body-sm text-light-on-surface-variant tabular-nums">412 baris · CSV</div>
+                    </div>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sub-menu 3: Param -->
+            <div class="border border-light-outline-variant rounded bg-light-surface-container-lowest overflow-hidden">
+              <button type="button" data-collapse-target="section-param" aria-expanded="true" class="collapse-toggle w-full px-2.5 py-2 flex items-center justify-between bg-light-surface-container/50 hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">tune</span>
+                  <span class="font-label text-label-md text-light-on-surface">Param</span>
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums">10</span>
+                  <span class="collapse-chevron material-symbols-outlined text-body-md text-light-on-surface-variant transition-transform duration-state-change">expand_more</span>
+                </span>
+              </button>
+              <div id="section-param" class="p-2 flex flex-col gap-1.5 border-t border-light-outline-variant max-h-64 overflow-y-auto">
+                <!-- Param Folder 4G -->
+                <div class="rounded border border-light-outline-variant/70 bg-light-surface-container-low/50 overflow-hidden">
+                  <button type="button" data-collapse-target="param-folder-4g" aria-expanded="true" class="collapse-toggle w-full px-2 py-1.5 flex items-center justify-between hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">folder</span>
+                      <span class="font-label text-label-md text-light-on-surface">4G</span>
+                    </span>
+                    <span class="flex items-center gap-1">
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">7</span>
+                      <span class="collapse-chevron material-symbols-outlined text-body-md text-light-on-surface-variant">expand_more</span>
+                    </span>
+                  </button>
+                  <div id="param-folder-4g" class="p-1.5 flex flex-col gap-1 border-t border-light-outline-variant/70 bg-light-surface-container-lowest">
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">timestamp_utc</span>
+                      <span class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container px-1.5 py-0.5 rounded-sm">TS</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">sensor_id</span>
+                      <span class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container px-1.5 py-0.5 rounded-sm">STR</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">lokasi_node</span>
+                      <span class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container px-1.5 py-0.5 rounded-sm">CAT</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">suhu_c</span>
+                      <span class="font-label text-label-md text-light-primary bg-light-surface-variant px-1.5 py-0.5 rounded-sm">NUM</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">kelembapan_pct</span>
+                      <span class="font-label text-label-md text-light-primary bg-light-surface-variant px-1.5 py-0.5 rounded-sm">NUM</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">status</span>
+                      <span class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container px-1.5 py-0.5 rounded-sm">CAT</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">catatan_log</span>
+                      <span class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container px-1.5 py-0.5 rounded-sm">STR</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Param Folder 5G -->
+                <div class="rounded border border-light-outline-variant/70 bg-light-surface-container-low/50 overflow-hidden">
+                  <button type="button" data-collapse-target="param-folder-5g" aria-expanded="false" class="collapse-toggle w-full px-2 py-1.5 flex items-center justify-between hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span class="flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">folder</span>
+                      <span class="font-label text-label-md text-light-on-surface">5G</span>
+                    </span>
+                    <span class="flex items-center gap-1">
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">3</span>
+                      <span class="collapse-chevron material-symbols-outlined text-body-md text-light-on-surface-variant">chevron_right</span>
+                    </span>
+                  </button>
+                  <div id="param-folder-5g" class="hidden p-1.5 flex flex-col gap-1 border-t border-light-outline-variant/70 bg-light-surface-container-lowest">
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">ss_rsrp_dbm</span>
+                      <span class="font-label text-label-md text-light-primary bg-light-surface-variant px-1.5 py-0.5 rounded-sm">NUM</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">ss_sinr_db</span>
+                      <span class="font-label text-label-md text-light-primary bg-light-surface-variant px-1.5 py-0.5 rounded-sm">NUM</span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 px-2 py-1 rounded bg-light-surface-container-low/50">
+                      <span class="font-mono text-mono-sm text-light-on-surface">pci_nr</span>
+                      <span class="font-label text-label-md text-light-on-surface-variant bg-light-surface-container px-1.5 py-0.5 rounded-sm">CAT</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Panel 2: BTS (Import BTS + Multi-Select Checkboxes) -->
+          <div data-left-panel="bts" class="left-panel-view hidden p-3 flex flex-col gap-3">
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="btn-import-bts" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">cell_tower</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Import BTS</span>
+            </button>
+
+            <div class="border border-light-outline-variant rounded bg-light-surface-container-lowest overflow-hidden">
+              <div class="px-2.5 py-2 bg-light-surface-container/50 border-b border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-surface">Daftar BTS Terimpor</span>
+                <span id="bts-active-count" class="font-mono text-mono-sm text-light-primary tabular-nums">2/4</span>
+              </div>
+              <div class="p-2 flex flex-col gap-1 max-h-80 overflow-y-auto">
+                <label class="flex items-center justify-between gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <span class="flex items-center gap-2 min-w-0">
+                    <input type="checkbox" checked class="bts-checkbox rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="min-w-0">
+                      <span class="block font-mono text-mono-sm text-light-on-surface">BTS_JKT_SEL_01</span>
+                      <span class="block font-body text-body-sm text-light-on-surface-variant">LTE 1800 · 3 Sektor</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="flex items-center justify-between gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <span class="flex items-center gap-2 min-w-0">
+                    <input type="checkbox" checked class="bts-checkbox rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="min-w-0">
+                      <span class="block font-mono text-mono-sm text-light-on-surface">BTS_JKT_BARAT_04</span>
+                      <span class="block font-body text-body-sm text-light-on-surface-variant">LTE 2100 · 3 Sektor</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="flex items-center justify-between gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <span class="flex items-center gap-2 min-w-0">
+                    <input type="checkbox" class="bts-checkbox rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="min-w-0">
+                      <span class="block font-mono text-mono-sm text-light-on-surface">BTS_BDG_UTARA_02</span>
+                      <span class="block font-body text-body-sm text-light-on-surface-variant">5G NR 3500 · 3 Sektor</span>
+                    </span>
+                  </span>
+                </label>
+
+                <label class="flex items-center justify-between gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <span class="flex items-center gap-2 min-w-0">
+                    <input type="checkbox" class="bts-checkbox rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                    <span class="min-w-0">
+                      <span class="block font-mono text-mono-sm text-light-on-surface">BTS_SBY_PUSAT_07</span>
+                      <span class="block font-body text-body-sm text-light-on-surface-variant">LTE 900 · 2 Sektor</span>
+                    </span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: MAP (2 Windows: Online & Offline, Single-Select) -->
+          <div data-left-panel="map" class="left-panel-view hidden p-3 flex flex-col gap-3">
+            <!-- Window 1: Online Maps -->
+            <div class="border border-light-outline-variant rounded bg-light-surface-container-lowest overflow-hidden">
+              <div class="px-2.5 py-2 bg-light-surface-container/50 border-b border-light-outline-variant flex items-center justify-between">
+                <span class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">public</span>
+                  <span class="font-label text-label-md text-light-on-surface">Online</span>
+                </span>
+                <span class="font-label text-label-md text-light-secondary">Pilih 1</span>
+              </div>
+              <div class="p-2 flex flex-col gap-1 max-h-44 overflow-y-auto">
+                <label class="flex items-center gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <input type="radio" name="active-map-layer" value="osm-standard" checked class="border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="min-w-0">
+                    <span class="block font-body text-body-sm text-light-on-surface">OpenStreetMap Standard</span>
+                    <span class="block font-mono text-mono-sm text-light-on-surface-variant">Tile · Online</span>
+                  </span>
+                </label>
+
+                <label class="flex items-center gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <input type="radio" name="active-map-layer" value="satellite-hybrid" class="border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="min-w-0">
+                    <span class="block font-body text-body-sm text-light-on-surface">Satellite Hybrid</span>
+                    <span class="block font-mono text-mono-sm text-light-on-surface-variant">Aerial · Online</span>
+                  </span>
+                </label>
+
+                <label class="flex items-center gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <input type="radio" name="active-map-layer" value="terrain-topo" class="border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="min-w-0">
+                    <span class="block font-body text-body-sm text-light-on-surface">Terrain Topo</span>
+                    <span class="block font-mono text-mono-sm text-light-on-surface-variant">Elevation · Online</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Window 2: Offline Maps -->
+            <div class="border border-light-outline-variant rounded bg-light-surface-container-lowest overflow-hidden">
+              <div class="px-2.5 py-2 bg-light-surface-container/50 border-b border-light-outline-variant flex items-center justify-between">
+                <span class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">offline_pin</span>
+                  <span class="font-label text-label-md text-light-on-surface">Offline</span>
+                </span>
+                <span class="font-label text-label-md text-light-on-surface-variant">Lokal</span>
+              </div>
+              <div class="p-2 flex flex-col gap-1 max-h-44 overflow-y-auto">
+                <label class="flex items-center gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <input type="radio" name="active-map-layer" value="jabar-offline" class="border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="min-w-0">
+                    <span class="block font-mono text-mono-sm text-light-on-surface break-all">Jawa_Barat_v2.mbtiles</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant tabular-nums">420 MB · Offline</span>
+                  </span>
+                </label>
+
+                <label class="flex items-center gap-2 px-2 py-1.5 rounded hover:bg-light-surface-container cursor-pointer transition-colors duration-state-change">
+                  <input type="radio" name="active-map-layer" value="jabodetabek-offline" class="border-light-outline text-light-primary focus:ring-light-primary">
+                  <span class="min-w-0">
+                    <span class="block font-mono text-mono-sm text-light-on-surface break-all">Jabodetabek_Vec.mbtiles</span>
+                    <span class="block font-body text-body-sm text-light-on-surface-variant tabular-nums">185 MB · Offline</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rail Footer Action -->
+        <div class="p-3 border-t border-light-outline-variant flex flex-col gap-2">
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="btn-open-file" class="w-full inline-flex items-center justify-center gap-2 px-3 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">upload_file</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Muat File Baru</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Right Workspace -->
+      <div class="flex-1 min-w-0 flex flex-col">
+
+      <!-- Main Content (Kosong) -->
+      <main id="right-workspace-main" class="flex-1 p-5 bg-light-surface"></main>
+    </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.file-switch-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.file-switch-btn').forEach(b => {
+            b.classList.remove('bg-light-surface-container', 'text-light-primary');
+          });
+          btn.classList.add('bg-light-surface-container', 'text-light-primary');
+        });
+      });
+
+      document.querySelectorAll('.left-tab-btn').forEach(tab => {
+        tab.addEventListener('click', function () {
+          const target = tab.getAttribute('data-left-tab');
+          document.querySelectorAll('.left-tab-btn').forEach(t => {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'left-tab-btn px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'left-tab-btn px-2 py-1 rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-md border border-light-outline-variant/60 transition-colors duration-state-change';
+          document.querySelectorAll('.left-panel-view').forEach(panel => {
+            panel.classList.toggle('hidden', panel.getAttribute('data-left-panel') !== target);
+          });
+        });
+      });
+
+      document.querySelectorAll('.bts-checkbox').forEach(cb => {
+        cb.addEventListener('change', function () {
+          const allBts = Array.from(document.querySelectorAll('.bts-checkbox'));
+          const checkedBts = allBts.filter(c => c.checked).length;
+          document.getElementById('bts-active-count').textContent = `${checkedBts}/${allBts.length}`;
+        });
+      });
+
+      document.querySelectorAll('.collapse-toggle').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const targetId = btn.getAttribute('data-collapse-target');
+          const targetEl = document.getElementById(targetId);
+          if (!targetEl) return;
+          const isHidden = targetEl.classList.toggle('hidden');
+          document.querySelectorAll(`.collapse-toggle[data-collapse-target="${targetId}"]`).forEach(t => {
+            t.setAttribute('aria-expanded', String(!isHidden));
+            const ch = t.querySelector('.collapse-chevron');
+            if (ch) ch.textContent = isHidden ? 'chevron_right' : 'expand_more';
+          });
+        });
+      });
+
+      const btnAddFolder = document.getElementById('btn-add-folder');
+      if (btnAddFolder) {
+        let folderCounter = 1;
+        btnAddFolder.addEventListener('click', function () {
+          const sectionFolder = document.getElementById('section-folder');
+          if (!sectionFolder) return;
+          sectionFolder.classList.remove('hidden');
+          const newBtn = document.createElement('button');
+          newBtn.type = 'button';
+          newBtn.className = 'w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container text-light-on-surface-variant flex items-center justify-between gap-2 transition-colors duration-state-change';
+          newBtn.innerHTML = `<span class="flex items-center gap-1.5 min-w-0"><span class="material-symbols-outlined text-body-md" aria-hidden="true">folder</span><span class="font-mono text-mono-sm break-all">folder-baru-${folderCounter}/</span></span><span class="font-mono text-mono-sm tabular-nums">0</span>`;
+          sectionFolder.appendChild(newBtn);
+          folderCounter += 1;
+        });
+      }
+
+      const alatPlayStatus = document.getElementById('alat-play-status');
+      let playState = 'Siap';
+      let currentTrack = 1;
+      const totalTracks = 8;
+      let playSpeed = '1x';
+      let activeColorSet = 'Signal RSRP';
+
+      function updateAlatPlayStatus() {
+        if (!alatPlayStatus) return;
+        alatPlayStatus.textContent = `${playState} · Trek ${currentTrack}/${totalTracks} · ${playSpeed} · Color Set: ${activeColorSet}`;
+      }
+
+      const btnAlat = document.getElementById('btn-menu-alat');
+      const menuAlatDropdown = document.getElementById('menu-alat-dropdown');
+      if (btnAlat && menuAlatDropdown) {
+        btnAlat.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = !menuAlatDropdown.classList.toggle('hidden');
+          btnAlat.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        document.addEventListener('click', function (e) {
+          if (!menuAlatDropdown.contains(e.target) && e.target !== btnAlat) {
+            menuAlatDropdown.classList.add('hidden');
+            btnAlat.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        document.querySelectorAll('.color-set-option').forEach(opt => {
+          opt.addEventListener('click', function () {
+            activeColorSet = opt.getAttribute('data-color-set');
+            document.querySelectorAll('.color-set-option').forEach(o => {
+              o.setAttribute('aria-checked', 'false');
+              o.className = 'color-set-option w-full text-left px-2 py-1.5 rounded hover:bg-light-surface-container text-light-on-surface flex items-center justify-between gap-2 transition-colors duration-state-change';
+            });
+            opt.setAttribute('aria-checked', 'true');
+            opt.className = 'color-set-option w-full text-left px-2 py-1.5 rounded bg-light-surface-container text-light-primary flex items-center justify-between gap-2 transition-colors duration-state-change';
+            menuAlatDropdown.classList.add('hidden');
+            btnAlat.setAttribute('aria-expanded', 'false');
+            updateAlatPlayStatus();
+          });
+        });
+      }
+
+      const btnPlay = document.getElementById('btn-menu-play');
+      const btnStop = document.getElementById('btn-play-stop');
+      const btnPrev = document.getElementById('btn-play-prev');
+      const btnNext = document.getElementById('btn-play-next');
+      const btnFastRewind = document.getElementById('btn-play-fast-rewind');
+      const btnFastForward = document.getElementById('btn-play-fast-forward');
+
+      if (btnPlay) {
+        btnPlay.addEventListener('click', function () {
+          const isPlaying = btnPlay.getAttribute('aria-pressed') === 'true';
+          btnPlay.setAttribute('aria-pressed', String(!isPlaying));
+          document.getElementById('play-menu-icon').textContent = isPlaying ? 'play_arrow' : 'pause';
+          document.getElementById('play-menu-label').textContent = isPlaying ? 'Play' : 'Pause';
+          playState = isPlaying ? 'Dijeda' : 'Memutar';
+          if (playSpeed === '-4x' || playSpeed === '-2x') playSpeed = '1x';
+          updateAlatPlayStatus();
+        });
+      }
+
+      if (btnStop && btnPlay) {
+        btnStop.addEventListener('click', function () {
+          btnPlay.setAttribute('aria-pressed', 'false');
+          document.getElementById('play-menu-icon').textContent = 'play_arrow';
+          document.getElementById('play-menu-label').textContent = 'Play';
+          playState = 'Siap';
+          currentTrack = 1;
+          playSpeed = '1x';
+          updateAlatPlayStatus();
+        });
+      }
+
+      if (btnPrev) {
+        btnPrev.addEventListener('click', function () {
+          currentTrack = Math.max(1, currentTrack - 1);
+          updateAlatPlayStatus();
+        });
+      }
+
+      if (btnNext) {
+        btnNext.addEventListener('click', function () {
+          currentTrack = Math.min(totalTracks, currentTrack + 1);
+          updateAlatPlayStatus();
+        });
+      }
+
+      if (btnFastRewind) {
+        btnFastRewind.addEventListener('click', function () {
+          playSpeed = playSpeed === '-2x' ? '-4x' : '-2x';
+          playState = 'Mundur Cepat';
+          currentTrack = Math.max(1, currentTrack - 1);
+          updateAlatPlayStatus();
+        });
+      }
+
+      if (btnFastForward) {
+        btnFastForward.addEventListener('click', function () {
+          playSpeed = playSpeed === '2x' ? '4x' : '2x';
+          playState = 'Maju Cepat';
+          currentTrack = Math.min(totalTracks, currentTrack + 1);
+          updateAlatPlayStatus();
+        });
+      }
+
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      if (mobileToggle) {
+        mobileToggle.addEventListener('click', function () {
+          document.getElementById('rail-content').classList.toggle('hidden');
+        });
+      }
+
+      const searchLogfileInput = document.getElementById('search-logfile-input');
+      if (searchLogfileInput) {
+        searchLogfileInput.addEventListener('input', function (e) {
+          const q = e.target.value.trim().toLowerCase();
+          document.querySelectorAll('#logfile-list .file-switch-btn').forEach(btn => {
+            const text = btn.textContent.toLowerCase();
+            btn.classList.toggle('hidden', q !== '' && !text.includes(q));
+          });
+        });
+      }
+
+      updateAlatPlayStatus();
+    })();
+  </script>
+
+
+</body></html>

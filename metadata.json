@@ -1,0 +1,8 @@
+{
+  "name": "Log analizer",
+  "description": "DT Analyzer — Penampil logfile drive test Nemo (.nmf) 100% di browser dengan peta Leaflet Canvas, juring BTS, grafik Recharts, dan LogGrid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
